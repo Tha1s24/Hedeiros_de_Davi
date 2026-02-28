@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Herdeiros de Davi</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Acesso ao Portal</h1>
+        <p>Entre com suas credenciais para continuar.</p>
+    </header>
+
+    <main>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <p class="flash-message">{{ message }}</p>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+
+        <form action="/login" method="POST">
+            <div>
+                <label for="nome">Nome de Usuário:</label><br>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="senha">Senha:</label><br>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+
+            <br>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p>Não tem uma conta? <a href="/tamplates/cadastro.html">Cadastre-se aqui</a>.</p>
+        <p><a href="/tamplates/index.html">Voltar ao Início</a></p>
+    </main>
+</body>
+</html>

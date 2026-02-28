@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: O Dilema do Rei Davi</title>
+    <link rel="stylesheet" href="/static/css/quiz.css">
+</head>
+<body>
+    <header>
+        <h1>Tribunal de Sião: O Quiz do Rei</h1>
+        <p>Como você governaria sua casa e seu reino diante destes conflitos?</p>
+        <hr>
+    </header>
+
+    <main>
+        <form action="/enviar-quiz" method="POST">
+            
+            <section>
+                <h3>1. O Caso de Amnom</h3>
+                <p>Seu filho primogênito, Amnom, cometeu um grave erro contra sua irmã Tamar. Como pai e rei, qual sua reação?</p>
+                <input type="radio" id="q1a" name="amnom" value="misericordia">
+                <label for="q1a">Ficar irado, mas não aplicar punição severa por amor ao filho.</label><br>
+                
+                <input type="radio" id="q1b" name="amnom" value="justica">
+                <label for="q1b">Aplicar a lei de Israel rigorosamente, independente de ser seu herdeiro.</label><br>
+                
+                <input type="radio" id="q1c" name="amnom" value="omissao">
+                <label for="q1c">Esperar que o tempo cure as feridas familiares sem intervir.</label>
+            </section>
+
+            <br>
+
+            <section>
+                <h3>2. A Voz de Tamar</h3>
+                <p>Tamar clama por justiça e vive desolada. O que você faz para restaurar a dignidade de sua filha?</p>
+                <input type="radio" id="q2a" name="tamar" value="acolhimento">
+                <label for="q2a">Trazê-la para o palácio e dar-lhe honras públicas de princesa.</label><br>
+                
+                <input type="radio" id="q2b" name="tamar" value="vinganca">
+                <label for="q2b">Permitir que seus irmãos decidam a punição do agressor.</label><br>
+                
+                <input type="radio" id="q2c" name="tamar" value="silencio">
+                <label for="q2c">Aconselhá-la a manter o silêncio para preservar a imagem da família real.</label>
+            </section>
+
+            <br>
+
+            <section>
+                <h3>3. A Rebelião de Absalão</h3>
+                <p>Absalão está no portão da cidade conquistando o coração do povo para usurpar o trono. Qual sua estratégia?</p>
+                <input type="radio" id="q3a" name="absalao" value="confronto">
+                <label for="q3a">Enviar o exército imediatamente para sufocar a rebelião.</label><br>
+                
+                <input type="radio" id="q3b" name="absalao" value="diplomacia">
+                <label for="q3b">Convocar Absalão para uma conversa franca e dividir o poder.</label><br>
+                
+                <input type="radio" id="q3c" name="absalao" value="fuga">
+                <label for="q3c">Abandonar Jerusalém temporariamente para evitar um massacre no povo.</label>
+            </section>
+
+            <br>
+
+            <section>
+                <h3>4. A Ganância de Adonias</h3>
+                <p>Adonias se autoproclamou rei enquanto você está debilitado. Como você garante a ordem sucessória?</p>
+                <input type="radio" id="q4a" name="adonias" value="autoridade">
+                <label for="q4a">Ordenar imediatamente a unção pública do sucessor prometido.</label><br>
+                
+                <input type="radio" id="q4b" name="adonias" value="perdao">
+                <label for="q4b">Perdoar Adonias e deixá-lo como um conselheiro no reino.</label><br>
+                
+                <input type="radio" id="q4c" name="adonias" value="indecisao">
+                <label for="q4c">Deixar que os líderes das tribos escolham entre ele e Salomão.</label>
+            </section>
+
+            <br>
+
+            <section>
+                <h3>5. O Legado de Salomão</h3>
+                <p>Salomão assumirá o reino. Qual o conselho principal que você deixa em seu leito de morte?</p>
+                <input type="radio" id="q5a" name="salomao" value="sabedoria">
+                <label for="q5a">"Seja forte e siga as leis de Deus para que tudo prospere."</label><br>
+                
+                <input type="radio" id="q5b" name="salomao" value="poder">
+                <label for="q5b">"Elimine seus inimigos políticos para garantir a paz do trono."</label><br>
+                
+                <input type="radio" id="q5c" name="salomao" value="riqueza">
+                <label for="q5c">"Expanda as fronteiras e acumule tesouros para Israel."</label>
+            </section>
+
+            <br>
+            <hr>
+            <button type="submit">Enviar Respostas e Ver Ranking</button>
+        </form>
+    </main>
+
+    <footer>
+        <p><a href="/tamplates/index.html">Voltar ao Portal</a></p>
+        <p>&copy; 2024 - Sistema de Ranking Herdeiros de Davi</p>
+    </footer>
+</body>
+</html>

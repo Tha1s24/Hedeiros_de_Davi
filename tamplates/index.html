@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herdeiros de Davi | Portal Interativo</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fauna+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+<nav>
+    <div class="logo">HERDEIROS DE DAVI</div>
+    <ul>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#relacionamentos">Relacionamentos</a></li>
+        <li><a href="/quiz">Quiz do Rei</a></li>
+        
+        <template>
+            {% if current_user.is_authenticated %}
+        </template>
+                <li><span>Olá, {{ current_user.nome }}</span></li>
+                <li><a href="{{ url_for('logout') }}" class="btn-logout">Sair</a></li>
+        <template>
+            {% else %}
+        </template>
+                <li><a href="{{ url_for('login') }}">Login</a></li>
+        <template>
+            {% endif %}
+        </template>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>A Linhagem do Trono</h1>
+            <p>Explore a trajetória, virtudes e erros dos filhos do Rei Davi.</p>
+        </section>
+
+        <section id="timeline" class="section-container">
+            <h2 class="section-title">Crônicas dos Herdeiros</h2>
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item" data-filho="amnom">
+                    <div class="timeline-content">
+                        <h3>Amnom</h3>
+                        <span class="tag erro">Erro: Impulsividade</span>
+                        <p>O primogênito, cuja história é marcada pela tragédia de Tamar.</p>
+                        <button onclick="abrirDetalhes('amnom')">Ver Trajetória</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-filho="tamar">
+                    <div class="timeline-content">
+                        <h3>Tamar</h3>
+                        <span class="tag virtude">Virtude: Resiliência</span>
+                        <p>A princesa cuja justiça foi buscada por Absalão após a dor.</p>
+                        <button onclick="abrirDetalhes('tamar')">Ver Trajetória</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-filho="absalao">
+                    <div class="timeline-content">
+                        <h3>Absalão</h3>
+                        <span class="tag erro">Erro: Rebelião</span>
+                        <p>O filho belo e carismático que desafiou o próprio pai pelo trono.</p>
+                        <button onclick="abrirDetalhes('absalao')">Ver Trajetória</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-filho="adonias">
+                    <div class="timeline-content">
+                        <h3>Adonias</h3>
+                        <span class="tag erro">Erro: Ambição</span>
+                        <p>Aquele que tentou se autoproclamar rei antes da sucessão oficial.</p>
+                        <button onclick="abrirDetalhes('adonias')">Ver Trajetória</button>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-filho="salomao">
+                    <div class="timeline-content">
+                        <h3>Salomão</h3>
+                        <span class="tag virtude">Virtude: Sabedoria</span>
+                        <p>O sucessor que construiu o Templo e elevou Israel ao ápice.</p>
+                        <button onclick="abrirDetalhes('salomao')">Ver Trajetória</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="relacionamentos" class="section-container gray-bg">
+            <h2 class="section-title">Mapa de Conexões com Davi</h2>
+            <div id="relacionamento-chart">
+                <p class="instrucao">Clique nos herdeiros para ver o nível de afinidade com o Rei Davi.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Herdeiros de Davi - Projeto de Desenvolvimento Web Bíblico</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

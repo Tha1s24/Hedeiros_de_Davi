@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking Real | Herdeiros de Davi
+    <link rel="stylesheet" href="/static/css/style.css">   
+    </title>
+</head>
+<body>
+    <body>
+
+    <header>
+        <h1>Salão de Honra de Israel</h1>
+        <p>Os governantes que demonstraram maior sabedoria em suas decisões.</p>
+        <hr>
+    </header>
+
+    <main>
+        <table>
+            <thead>
+                <tr>
+                    <th>Posição</th>
+                    <th>Nome do Usuário</th>
+                    <th>Pontuação (Sabedoria)</th>
+                    <th>Perfil de Governo</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in ranking %}
+                <tr>
+                    <td>{{ loop.index }}º</td>
+                    <td>{{ item.nome }}</td>
+                    <td>{{ item.pontuacao }} pts</td>
+                    <td><strong>{{ item.perfil_rei }}</strong></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        {% if not ranking %}
+            <p>Ainda não há reis no ranking. Seja o primeiro!</p>
+        {% endif %}
+
+        <br>
+        <hr>
+        <p><a href="/tamplates/quiz.html">Tentar Novamente</a> | <a href="/tamplates/index.html">Voltar ao Início</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Sistema de Ranking Herdeiros de Davi</p>
+    </footer>
+</body>
+</html>

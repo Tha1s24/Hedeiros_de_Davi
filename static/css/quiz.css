@@ -1,0 +1,83 @@
+:root {
+    --cor-pergaminho: #f2e3c9;
+    --borda-marrom: #5d4037;
+    --texto-antigo: #2d2d2d;
+    --destaque-rei: #8b0000; /* Vermelho Real */
+}
+
+body.quiz-page {
+    background-image: url('../img/textura-pedra.jpg'); /* Opcional: fundo de parede de castelo */
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.pergaminho {
+    background-color: var(--cor-pergaminho);
+    max-width: 700px;
+    padding: 60px;
+    border: 2px solid #d4b483;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.5), inset 0 0 50px rgba(0,0,0,0.1);
+    position: relative;
+    font-family: 'Fauna One', serif;
+    color: var(--texto-antigo);
+}
+
+/* Efeito de borda enrolada do pergaminho */
+.pergaminho::before, .pergaminho::after {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 100%;
+    background: #e6d3b3;
+    left: 0;
+    border: 1px solid #c5a676;
+}
+.pergaminho::before { top: -10px; border-radius: 50% 50% 0 0; }
+.pergaminho::after { bottom: -10px; border-radius: 0 0 50% 50%; }
+
+.pergaminho h1 {
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    color: var(--destaque-rei);
+    border-bottom: 2px solid var(--borda-marrom);
+    padding-bottom: 10px;
+}
+
+.questao {
+    margin-bottom: 30px;
+    padding: 15px;
+    border-bottom: 1px dashed rgba(0,0,0,0.2);
+}
+
+.questao h3 { color: var(--borda-marrom); }
+
+/* Estilizando os Radios */
+input[type="radio"] {
+    accent-color: var(--destaque-rei);
+    cursor: pointer;
+}
+
+label {
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-left: 10px;
+}
+
+.btn-enviar {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: var(--destaque-rei);
+    color: white;
+    border: none;
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background: #5a0000;
+}
